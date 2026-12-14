@@ -101,9 +101,9 @@ My interests in technology education include:
 
 ## 📫 Connect With Me
 
+- **LinkedIn:** [David James](https://www.linkedin.com/in/david-james-4878bb353/)
 - **GitHub:** [@davidjamescs](https://github.com/davidjamescs)
 - **Website:** [AbujaForge](https://abujaforge.com.ng)
-- **LinkedIn:** [David James](https://www.linkedin.com/in/david-james-4878bb353/)
 ---
 
 *Researching, developing and teaching through technology.*
